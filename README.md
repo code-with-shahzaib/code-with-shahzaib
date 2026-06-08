@@ -12,13 +12,7 @@ Python Developer • AI Enthusiast • Future AI Engineer • Founder of DreamTe
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=code-with-shahzaib&theme=tokyonight&hide_border=true" alt="github streak" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=code-with-shahzaib&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="github stats" />
-</p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=code-with-shahzaib&layout=compact&theme=tokyonight&hide_border=true" alt="top languages" />
-</p>
 
 ---
 
