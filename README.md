@@ -1,93 +1,135 @@
-<h1 align="center">Hi, I'm Muhammad Shahzaib 👋</h1>
-<h3 align="center">Python Developer | Junior Software Engineer | AI & Automation Enthusiast</h3>
+```md
+<h1 align="center">Hi 👋, I'm Muhammad Shahzaib</h1>
 
-<!-- Profile views -->
+<h3 align="center">
+Python Developer • AI Enthusiast • Future AI Engineer • Founder of DreamTechX
+</h3>
+
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=code-with-shahzaib&label=Profile+Views&color=blueviolet&style=flat" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=code-with-shahzaib&label=Profile%20Views&color=blueviolet&style=flat" alt="profile views" />
 </p>
 
-<!-- GitHub Streak -->
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=code-with-shahzaib&theme=radical&hide_border=true" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=code-with-shahzaib&theme=tokyonight&hide_border=true" alt="github streak" />
 </p>
 
-<!-- GitHub Stats -->
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=code-with-shahzaib&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=code-with-shahzaib&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="github stats" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=code-with-shahzaib&layout=compact&theme=tokyonight&hide_border=true" alt="top languages" />
 </p>
 
 ---
 
-## 🚀 About Me
+# 🚀 About Me
 
-👨‍💻 I'm a self-taught Python developer from Pakistan, with a passion for creating intelligent tools, automation software, and AI systems.
-
-💼 Previously worked as a **Junior Software Engineer** at Premax Arts and Designs, where I contributed to backend development and automation systems.
-
-🧠 Currently developing a **real-world business management system** for a client, automating operations using Python and AI.
-
-🌟 Founder in progress of **DreamTechX**, an emerging tech startup aimed at providing businesses and individuals with custom software and AI-powered solutions to solve real-world challenges.
-
-📆 I'm committed to **daily contributions** to continuously grow my skills and share my journey — _One streak at a time._
+- 👨‍💻 Self-taught Python developer from Pakistan
+- 🌱 Currently learning Python, automation, AI, and problem solving
+- 🎯 Future goal: Become a professional AI Engineer
+- 🚀 Building my future startup: **DreamTechX**
+- 🎥 Sharing my coding journey through **CodeWithShahzaib**
+- 🔥 Focused on consistency, growth, and building real projects
 
 ---
 
-## 🛠️ Languages & Tools
+# 🛠️ Languages & Tools
 
 <p align="left">
-  <img src="https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/-VSCode-007ACC?style=flat&logo=visual-studio-code&logoColor=white" />
-  <img src="https://img.shields.io/badge/-Linux-FCC624?style=flat&logo=linux&logoColor=black" />
+
+<img src="https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white" />
+
+<img src="https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white" />
+
+<img src="https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white" />
+
+<img src="https://img.shields.io/badge/-VS%20Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white" />
+
+<img src="https://img.shields.io/badge/-PyCharm-000000?style=flat&logo=pycharm&logoColor=white" />
+
 </p>
 
 ---
 
-## 🔥 Daily Practice Progress
+# 🤖 AI Tools I Use
 
-📌 I solve **two Python problems daily** and push my solutions to the repo below to track my streak and growth:
+<p align="left">
 
-👉 [Python Practice Series Repo](https://github.com/code-with-shahzaib/python-problem-series)
+<img src="https://img.shields.io/badge/-ChatGPT-10A37F?style=flat&logo=openai&logoColor=white" />
 
----
+<img src="https://img.shields.io/badge/-Claude-D97757?style=flat" />
 
-## 🧠 Current Focus
+<img src="https://img.shields.io/badge/-Gemini-4285F4?style=flat&logo=google&logoColor=white" />
 
-- Building a **real-world business management system** for a client.
-- Mastering **advanced Python, automation, and AI concepts**.
-- Exploring **data handling, APIs, and machine learning** to enhance my skill set.
+<img src="https://img.shields.io/badge/-DeepSeek-000000?style=flat" />
 
----
-
-## 🛡 DreamTechX — Future Vision
-
-> "Automate. Innovate. Dominate."
-
-🚀 Laying the foundation for **DreamTechX**, a tech startup dedicated to:
-- Providing **custom software** solutions to businesses.
-- Creating **AI assistants and automations** to increase productivity.
-- Developing **smart tools** that solve real-world challenges.
-
----
-
-## 📬 Connect With Me
-
-<p>
-  <a href="https://github.com/code-with-shahzaib"><img src="https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white" /></a>
-  <a href="mailto:codewithshahzaib@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.instagram.com/code_with_shahzaib/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white" /></a>
 </p>
 
 ---
 
-## ☕ Support My Journey
+# 🔥 Daily Practice Progress
 
-If you find my work helpful or inspiring, consider following me and giving a ⭐ to my repositories. Every contribution counts!
+📌 I solve coding problems regularly and push my solutions daily to improve my problem-solving skills and maintain consistency.
+
+👉 **Python Practice Repo:**  
+https://github.com/code-with-shahzaib/python-problem-series
 
 ---
 
-<!-- Footer Badge (optional) -->
+# 🧠 Current Focus
+
+- Solving LeetCode problems
+- Building Python projects
+- Learning automation and AI concepts
+- Strengthening problem-solving skills
+- Growing DreamTechX step by step
+
+---
+
+# 🛡️ DreamTechX Vision
+
+> "Automate. Innovate. Build the Future."
+
+DreamTechX is my long-term vision to build:
+- AI-powered applications
+- Smart automation systems
+- Productivity tools
+- Real-world software solutions
+
+---
+
+# 📈 Contribution Graph
+
 <p align="center">
-  <i>Made with ❤️ by Muhammad Shahzaib</i>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=code-with-shahzaib&theme=tokyo-night&hide_border=true" />
 </p>
+
+---
+
+# 📬 Connect With Me
+
+<p align="left">
+
+<a href="https://github.com/code-with-shahzaib">
+  <img src="https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white" />
+</a>
+
+<a href="https://www.instagram.com/code_with_shahzaib/">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white" />
+</a>
+
+</p>
+
+---
+
+# ☕ Philosophy
+
+> Small daily progress creates massive future results.
+
+---
+
+<p align="center">
+  <i>Built with consistency, curiosity, and lots of debugging.</i>
+</p>
+```
