@@ -22,7 +22,7 @@ Python Developer • AI Enthusiast • Future AI Engineer • Founder of DreamTe
 - 🌱 Currently learning Python, automation, AI, and problem solving
 - 🎯 Future goal: Become a professional AI Engineer
 - 🚀 Building my future startup: **DreamTechX**
-- 🎥 Sharing my coding journey through **CodeWithShahzaib**
+- 🎥 Sharing my coding journey through my YouTube Channel **CodeWithShahzaib**
 - 🔥 Focused on consistency, growth, and building real projects
 
 ---
@@ -66,8 +66,7 @@ Python Developer • AI Enthusiast • Future AI Engineer • Founder of DreamTe
 📌 I solve coding problems regularly and push my solutions daily to improve my problem-solving skills and maintain consistency.
 
 👉 **Python Practice Repo:**  
-https://github.com/code-with-shahzaib/python-problem-series
-
+https://github.com/code-with-shahzaib/Python-Practice-Problems
 ---
 
 # 🧠 Current Focus
@@ -82,7 +81,7 @@ https://github.com/code-with-shahzaib/python-problem-series
 
 # 🛡️ DreamTechX Vision
 
-> "Automate. Innovate. Build the Future."
+> "Automate. Innovate. Dominate."
 
 DreamTechX is my long-term vision to build:
 - AI-powered applications
