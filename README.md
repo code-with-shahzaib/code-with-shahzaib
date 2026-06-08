@@ -1,4 +1,3 @@
-```md
 <h1 align="center">Hi 👋, I'm Muhammad Shahzaib</h1>
 
 <h3 align="center">
@@ -132,4 +131,3 @@ DreamTechX is my long-term vision to build:
 <p align="center">
   <i>Built with consistency, curiosity, and lots of debugging.</i>
 </p>
-```
