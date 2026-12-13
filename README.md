@@ -105,7 +105,7 @@ With consistency, dedication, and Allah's will, this repository will document my
 ### 💻 Follow My Journey
 
 <p>
-  <a href="https://github.com/code-with-shahzaib/Python-Learning">
+  <a href="https://github.com/code-with-shahzaib/Python-Learning-Journey">
     <img src="https://img.shields.io/badge/Python-Learning-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python Learning"/>
   </a>
 </p>
@@ -126,7 +126,7 @@ Here are some of my learning projects:
 
 | Project | Description | Status |
 |---|---|---|
-| [Python Learning](https://github.com/code-with-shahzaib/Python-Learning) | Python concepts, exercises, problem solutions, and practical projects. | 🟢 In Progress |
+| [Python Learning](https://github.com/code-with-shahzaib/Python-Learning-Journey) | Python concepts, exercises, problem solutions, and practical projects. | 🟢 In Progress |
 | More Coming Soon | New experiments and real-world software projects. | 🔵 Planned |
 
 ---
