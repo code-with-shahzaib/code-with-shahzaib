@@ -27,12 +27,12 @@
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=code-with-shahzaib&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=code-with-shahzaib&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=code-with-shahzaib&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=21600" alt="GitHub Stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=code-with-shahzaib&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=21600" alt="Top Languages"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=code-with-shahzaib&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+  <img src="https://streak-stats.demolab.com?user=code-with-shahzaib&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 </p>
 
 <p align="center">
@@ -115,7 +115,7 @@ With consistency, dedication, and Allah's will, this repository will document my
 ---
 
 <!-- ================================================= -->
-<!--                 PROJECTS                          -->
+<!--                    PROJECTS                       -->
 <!-- ================================================= -->
 
 ## 🚀 Projects & Experiments
@@ -132,7 +132,7 @@ Here are some of my learning projects:
 ---
 
 <!-- ================================================= -->
-<!--                 DREAMTECHX                        -->
+<!--                   DREAMTECHX                      -->
 <!-- ================================================= -->
 
 ## 🏢 DreamTechX
@@ -155,7 +155,7 @@ My vision is to turn innovative ideas into useful products that make a differenc
 ---
 
 <!-- ================================================= -->
-<!--                  MY MISSION                       -->
+<!--                    MY MISSION                     -->
 <!-- ================================================= -->
 
 ## 🎯 My Mission
@@ -180,6 +180,7 @@ My mission is to grow from a Python developer into an AI Engineer by:
   <a href="https://github.com/code-with-shahzaib">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
+
   <a href="https://www.instagram.com/code_with_shahzaib/">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>
@@ -188,7 +189,7 @@ My mission is to grow from a Python developer into an AI Engineer by:
 ---
 
 <!-- ================================================= -->
-<!--                    FOOTER                         -->
+<!--                     FOOTER                        -->
 <!-- ================================================= -->
 
 <p align="center">
